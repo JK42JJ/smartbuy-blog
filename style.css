@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Apple SD Gothic Neo','Pretendard',-apple-system,'Malgun Gothic',sans-serif;color:#3d4c63;line-height:1.75;background:#fff}
+.hero{background:linear-gradient(115deg,#eaf6fd 0%,#cfeaf8 55%,#bfe3f6 100%);padding:56px 24px 48px;text-align:center}
+.hero .logo{font-size:26px;font-weight:800;letter-spacing:-1px;color:#15233f;text-decoration:none;display:inline-block}
+.hero .logo em{font-style:normal;color:#03c75a}
+.hero h1{margin:18px 0 8px;font-size:clamp(26px,5vw,40px);font-weight:800;letter-spacing:-1.5px;color:#15233f}
+.hero p{margin:0;color:#43607a;font-size:16px}
+.hero .cta{display:inline-block;margin-top:22px;background:#03c75a;color:#fff;font-weight:700;padding:11px 26px;border-radius:999px;text-decoration:none;font-size:15px}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+h2.sec{color:#15233f;font-size:20px;letter-spacing:-.5px;border-left:5px solid #03c75a;padding-left:12px}
+.card{display:block;border:1px solid #e3e9f1;border-radius:14px;padding:20px 22px;margin:14px 0;text-decoration:none;color:inherit;transition:box-shadow .15s}
+.card:hover{box-shadow:0 6px 20px rgba(21,35,63,.1)}
+.card .t{color:#15233f;font-weight:800;font-size:17px;letter-spacing:-.3px}
+.card .d{color:#7b8798;font-size:13px;margin-top:6px}
+article h1{color:#15233f;font-size:clamp(24px,4.5vw,32px);letter-spacing:-1px;line-height:1.35}
+article h2{color:#15233f;font-size:20px;margin-top:36px;border-left:5px solid #03c75a;padding-left:12px}
+article .meta{color:#98a4b5;font-size:13px}
+article b{color:#15233f}
+.store{background:#f2f8fd;border:1px solid #d8ecf8;border-radius:14px;padding:18px 20px;margin-top:36px}
+.store a{color:#02a94d;font-weight:700}
+footer{border-top:1px solid #eef2f7;padding:26px 20px 40px;text-align:center;color:#98a4b5;font-size:13px}
+footer a{color:#43607a}
